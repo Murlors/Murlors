@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Murlors&#39; GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 68, Total Commits  (last year) : 2080, Total PRs: 237, Total Issues: 51, Contributed to (last year): 17</desc>
+        <desc id="descId">Total Stars Earned: 68, Total Commits  (last year) : 2087, Total PRs: 237, Total Issues: 51, Contributed to (last year): 17</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 70.36395300977279;
+        stroke-dashoffset: 70.36143362248333;
       }
     }
   
