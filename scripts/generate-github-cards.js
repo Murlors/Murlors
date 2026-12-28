@@ -23,7 +23,7 @@ async function main() {
         username,
         layout: 'compact',
         hide_border: 'true',
-        exclude_repo: 'murlors.github.io',
+        exclude_repo: 'murlors.github.io,blog',
       },
     },
   ];
